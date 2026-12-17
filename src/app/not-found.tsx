@@ -8,7 +8,7 @@ export default function NotFound() {
       <p className="mt-3 text-texte-doux">
         Cette miniature ou cette page n&apos;existe pas (ou plus).
       </p>
-      <Link href="/" className="btn btn-primary mt-8">
+      <Link prefetch={false} href="/" className="btn btn-primary mt-8">
         Retour à la collection
       </Link>
     </div>

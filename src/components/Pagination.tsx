@@ -41,6 +41,7 @@ export default function Pagination({ page, totalPages, pathname, params }: Props
     >
       {page > 1 ? (
         <Link
+          prefetch={false}
           href={href(page - 1)}
           aria-label="Page précédente"
           className={`${item} bg-carte/80 hover:bg-surface`}
@@ -72,6 +73,7 @@ export default function Pagination({ page, totalPages, pathname, params }: Props
               </span>
             ) : (
               <Link
+                prefetch={false}
                 href={href(target)}
                 className={`${item} bg-carte/80 hover:bg-surface ${onMobile ? "" : "max-sm:hidden"}`}
               >
@@ -84,6 +86,7 @@ export default function Pagination({ page, totalPages, pathname, params }: Props
 
       {page < totalPages ? (
         <Link
+          prefetch={false}
           href={href(page + 1)}
           aria-label="Page suivante"
           className={`${item} bg-carte/80 hover:bg-surface`}

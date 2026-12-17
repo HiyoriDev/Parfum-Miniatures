@@ -45,6 +45,7 @@ export default function PerfumeDetail({ perfume, parfumeurs }: Props) {
 
           <div className="lg:pt-4">
             <Link
+              prefetch={false}
               href={parfumeurHref}
               className="text-sm font-medium tracking-[0.25em] text-accent-fonce uppercase transition-colors hover:text-texte"
             >

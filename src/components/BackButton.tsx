@@ -46,6 +46,7 @@ export default function BackButton({
 
   return (
     <Link
+      prefetch={false}
       href={fallback}
       onClick={(event) => {
         if (event.metaKey || event.ctrlKey || !previousPageIsOnSite()) return;

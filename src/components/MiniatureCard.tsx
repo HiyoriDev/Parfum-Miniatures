@@ -14,6 +14,7 @@ type Props = {
 export default function MiniatureCard({ perfume, onOpen, priority }: Props) {
   return (
     <Link
+      prefetch={false}
       href={`/parfum/${perfume.id}`}
       // Pas de gestionnaire du tout hors aperçu : la carte reste alors un composant serveur.
       onClick={

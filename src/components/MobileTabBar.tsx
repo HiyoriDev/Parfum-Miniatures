@@ -25,6 +25,7 @@ export default function MobileTabBar() {
           return (
             <li key={href}>
               <Link
+                prefetch={false}
                 href={href}
                 aria-current={active ? "page" : undefined}
                 className={`flex h-16 flex-col items-center justify-center gap-1 text-xs leading-none font-medium transition-colors focus-visible:-outline-offset-2 ${

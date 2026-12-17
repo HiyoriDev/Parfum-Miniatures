@@ -34,6 +34,7 @@ export default async function ParfumeursPage({ searchParams }: PageProps<"/parfu
           {parfumeurs.map(({ name, total }) => (
             <li key={name}>
               <Link
+                prefetch={false}
                 href={`/parfumeurs/${encodeURIComponent(name)}`}
                 className="panel flex h-full items-center justify-between gap-3 px-5 py-4 transition hover:-translate-y-0.5 hover:border-accent/50 motion-reduce:hover:translate-y-0"
               >

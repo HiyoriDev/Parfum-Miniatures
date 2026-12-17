@@ -14,6 +14,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 border-b border-texte/5 bg-surface/85 pt-[env(safe-area-inset-top)] shadow-sm backdrop-blur-md">
       <div className="mx-auto flex h-14 max-w-screen-2xl items-center justify-between gap-6 px-4 md:h-16 md:px-8">
         <Link
+          prefetch={false}
           href="/"
           className="font-display text-2xl font-semibold tracking-wide text-texte transition-colors hover:text-accent-fonce md:text-[28px]"
         >
@@ -27,6 +28,7 @@ export default function Header() {
               return (
                 <li key={href}>
                   <Link
+                    prefetch={false}
                     href={href}
                     aria-current={active ? "page" : undefined}
                     className={`relative rounded-xl px-4 py-2 text-base font-medium transition-colors after:absolute after:inset-x-4 after:-bottom-0.5 after:h-0.5 after:rounded-full after:transition-colors ${

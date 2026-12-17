@@ -117,7 +117,7 @@ export default function Lightbox({ perfumes, index, onIndexChange, onClose }: Pr
                 </p>
               )}
 
-              <Link href={`/parfum/${perfume.id}`} className="btn btn-secondary mt-6">
+              <Link prefetch={false} href={`/parfum/${perfume.id}`} className="btn btn-secondary mt-6">
                 <ExternalLink aria-hidden size={16} />
                 Voir la fiche
               </Link>

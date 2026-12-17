@@ -44,6 +44,7 @@ export default function AlphabetFilter({ pathname, letters, active, allLabel }: 
           return (
             <li key={label}>
               <Link
+                prefetch={false}
                 ref={isActive ? activeRef : undefined}
                 href={href}
                 scroll={false}
